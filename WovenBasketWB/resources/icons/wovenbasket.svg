@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <title>Woven Basket Offset Circle Layout</title>
+  <rect width="64" height="64" rx="8" fill="#eceff4"/>
+  <path d="M12 34c0-13.25 8.95-24 20-24s20 10.75 20 24-8.95 20-20 20-20-6.75-20-20z"
+        fill="none" stroke="#2e3440" stroke-width="4"/>
+  <path d="M19 34c0-8.84 5.82-16 13-16s13 7.16 13 16-5.82 13-13 13-13-4.16-13-13z"
+        fill="none" stroke="#5e81ac" stroke-width="4"/>
+  <circle cx="32" cy="8" r="4" fill="#a3be8c"/>
+  <circle cx="49" cy="18" r="4" fill="#a3be8c"/>
+  <circle cx="54" cy="36" r="4" fill="#a3be8c"/>
+  <circle cx="42" cy="52" r="4" fill="#a3be8c"/>
+  <circle cx="22" cy="52" r="4" fill="#a3be8c"/>
+  <circle cx="10" cy="36" r="4" fill="#a3be8c"/>
+  <circle cx="15" cy="18" r="4" fill="#a3be8c"/>
+  <circle cx="32" cy="32" r="3" fill="#bf616a"/>
+</svg>
