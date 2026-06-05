@@ -26,6 +26,9 @@ does not create pads, pockets, cuts, holes, or solids.
   `tiled_pdf_task_panel.py` contain the task panel UIs.
 - `tiled_pdf_export.py` contains the vector tiled PDF writer.
 - `resources/icons/` contains command and object SVG icons.
+- `scripts/install-wovenbasketwb.ps1` updates the manually cloned repository
+  from `origin`, restarts itself if the script changed, and installs only the
+  `WovenBasketWB` folder into FreeCAD's user `Mod` directory.
 
 ## Shared Geometry Rules
 
@@ -256,5 +259,7 @@ Current exporter limitation:
 - Source sketches are planar and contain one simple closed outer loop.
 - Generated circles are 2D layout wires only.
 - Units follow the active FreeCAD document units.
-- The workspace folder can be copied into FreeCAD's user `Mod` directory or
-  mapped there with a Windows junction.
+- The workbench folder can be copied into FreeCAD's user `Mod` directory.
+- The installer script treats the newest Git tag as the latest release by
+  default, falls back to the remote default branch if no tags exist, and also
+  supports installing the current branch or an explicit ref.

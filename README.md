@@ -45,9 +45,8 @@ handle line offset are allowed.
 
 ## Install for FreeCAD
 
-Copy the `WovenBasketWB` folder into your FreeCAD user `Mod` directory, or map
-this workspace folder there with a Windows junction. Restart FreeCAD after
-adding the workbench.
+Copy the `WovenBasketWB` folder into your FreeCAD user `Mod` directory. Restart
+FreeCAD after adding the workbench.
 
 Typical Windows target:
 
@@ -55,19 +54,47 @@ Typical Windows target:
 %APPDATA%\FreeCAD\v1-1\Mod\WovenBasketWB
 ```
 
-Junction example:
+## Install or Update from Git
+
+Clone this repository manually, then run
+[scripts/install-wovenbasketwb.ps1](scripts/install-wovenbasketwb.ps1) from the
+clone. The script updates that cloned repository from `origin`, restarts itself
+once if the script changed during the update, then copies only the
+`WovenBasketWB` folder into FreeCAD's user `Mod` directory.
 
 ```powershell
-$target = "C:\Path\To\Your\WovenBasketWB"
-$link = "$env:APPDATA\FreeCAD\v1-1\Mod\WovenBasketWB"
-$mod = Split-Path -Parent $link
-
-New-Item -ItemType Directory -Force -Path $mod
-New-Item -ItemType Junction -Path $link -Target $target
+git clone https://gitlab.com/group/project.git
+cd project
+.\scripts\install-wovenbasketwb.ps1
 ```
 
-To remove the junction, delete the `WovenBasketWB` junction entry in the FreeCAD
-`Mod` directory. Do not delete the original workspace folder.
+By default the script installs the newest Git tag as the latest release. If the
+repository has no tags, it falls back to the remote default branch.
+
+Update and install the currently checked-out branch instead:
+
+```powershell
+.\scripts\install-wovenbasketwb.ps1 -Ref current
+```
+
+Install a specific branch, tag, or commit:
+
+```powershell
+.\scripts\install-wovenbasketwb.ps1 -Ref "main"
+.\scripts\install-wovenbasketwb.ps1 -Ref "v1.0.0"
+```
+
+The default FreeCAD target is:
+
+```text
+%APPDATA%\FreeCAD\v1-1\Mod\WovenBasketWB
+```
+
+Restart FreeCAD after installing or updating.
+
+For a double-click launcher, copy or edit
+[scripts/run-installer.cmd](scripts/run-installer.cmd) and set its `INSTALLER`
+variable to the absolute path of `install-wovenbasketwb.ps1`.
 
 ## Use
 
