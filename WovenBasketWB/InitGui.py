@@ -37,16 +37,18 @@ class WovenBasketWorkbench(_WorkbenchBase):
         from WovenBasketWB import commands
 
         commands.register()
-        command_names = [
-            "WovenBasketWB_CreateOffsetCircleLayout",
-            "Separator",
+        offset_commands = ["WovenBasketWB_CreateOffsetCircleLayout"]
+        layout_commands = [
             "WovenBasketWB_CreateHandleLayout",
             "WovenBasketWB_CreateSpokeLayout",
-            "Separator",
-            "WovenBasketWB_ExportTiledPdf",
         ]
-        self.appendToolbar("Woven Basket", command_names)
-        self.appendMenu("Woven Basket", command_names)
+        export_commands = ["WovenBasketWB_ExportTiledPdf"]
+        all_commands = offset_commands + layout_commands + export_commands
+
+        self.appendToolbar("Woven Basket Offset", offset_commands)
+        self.appendToolbar("Woven Basket Layout", layout_commands)
+        self.appendToolbar("Woven Basket Export", export_commands)
+        self.appendMenu("Woven Basket", all_commands)
 
     def Activated(self):
         return

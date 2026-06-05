@@ -111,11 +111,11 @@ variable to the absolute path of `install-wovenbasketwb.ps1`.
 
 ## Toolbar
 
-The toolbar contains separate icons for offset circles, handle layout, spoke
-layout, and PDF export. Separators group the commands as:
+The workbench uses separate toolbar groups for offset circles, handle/spoke
+layout, and PDF export:
 
 ```text
-Offset Circle | Handle, Spoke | Export PDF
+Woven Basket Offset | Woven Basket Layout | Woven Basket Export
 ```
 
 ## Current Scope

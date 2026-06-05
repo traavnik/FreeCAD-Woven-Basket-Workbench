@@ -207,10 +207,8 @@ Current exporter limitation:
 - Existing-object Cancel restores a property snapshot.
 - Double-clicking `OffsetCircleLayout`, `HandleLayout`, or `SpokeLayout`
   reopens its editor.
-- The workbench toolbar uses separate icons for offset circles, handle layout,
-  spoke layout, and PDF export.
-- Toolbar/menu separators group commands as:
-  `Offset Circle | Handle, Spoke | Export PDF`.
+- The workbench uses separate toolbar groups for offset circles, handle/spoke
+  layout, and PDF export.
 
 ## Test Plan
 
